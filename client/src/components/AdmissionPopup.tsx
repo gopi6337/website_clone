@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { X, GraduationCap, CheckCircle2 } from "lucide-react";
 
 /**
- * AdmissionPopup — a single homepage modal announcing the US, UAE & Australia
+ * AdmissionPopup — a single homepage modal announcing the Australia & US
  * admissions drive for the human-teacher trial. Auto-opens ~1.5s after the homepage loads,
  * once per visitor (persisted in localStorage), and is dismissible via ✕,
  * click-outside, or Esc. CTA scrolls to the booking form (#booking).
@@ -14,8 +14,8 @@ import { X, GraduationCap, CheckCircle2 } from "lucide-react";
 const POPUP_ON = true;
 const SEEN_KEY = "eduversejr_admission_popup_seen_v1"; // stores last-dismissed timestamp (ms)
 const OPEN_DELAY_MS = 1500;
-// Admissions drive runs ~3 months — popup auto-stops showing after this date.
-const CAMPAIGN_END = new Date("2026-12-10T23:59:59");
+// Admissions drive — popup auto-stops showing after this date.
+const CAMPAIGN_END = new Date("2027-02-28T23:59:59");
 // A visitor who dismisses is reminded again after this many days (keeps the
 // drive active across the 3-month window without nagging on every visit).
 const REMIND_AFTER_DAYS = 7;
@@ -106,7 +106,7 @@ export default function AdmissionPopup() {
         {/* Header band */}
         <div className="bg-gradient-to-br from-blue-700 to-blue-500 px-7 pt-7 pb-6 text-white">
           <span className="inline-flex items-center gap-2 bg-amber-400 text-blue-900 border border-amber-300 rounded-full px-4 py-1.5 text-sm font-extrabold uppercase tracking-wide shadow-md">
-            <GraduationCap className="w-4 h-4" /> Admissions Open · US, UAE &amp; Australia
+            <GraduationCap className="w-4 h-4" /> Admissions Open · Australia &amp; US
           </span>
           <h3
             id="admission-popup-title"
@@ -119,7 +119,7 @@ export default function AdmissionPopup() {
             school curriculum.
           </p>
           <p className="mt-3 text-[11px] text-white/70">
-            Now open for <span className="font-semibold text-white/90">US, UAE &amp; Australia</span> · also
+            Now open for <span className="font-semibold text-white/90">Australia &amp; US</span> · also
             Singapore · UK · Canada
           </p>
         </div>
