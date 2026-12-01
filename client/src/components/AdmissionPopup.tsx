@@ -2,8 +2,8 @@ import { useEffect, useState } from "react";
 import { X, GraduationCap, CheckCircle2 } from "lucide-react";
 
 /**
- * AdmissionPopup — a single homepage modal announcing the US & UAE admissions
- * drive for the human-teacher trial. Auto-opens ~1.5s after the homepage loads,
+ * AdmissionPopup — a single homepage modal announcing the US, UAE & Australia
+ * admissions drive for the human-teacher trial. Auto-opens ~1.5s after the homepage loads,
  * once per visitor (persisted in localStorage), and is dismissible via ✕,
  * click-outside, or Esc. CTA scrolls to the booking form (#booking).
  *
@@ -106,7 +106,7 @@ export default function AdmissionPopup() {
         {/* Header band */}
         <div className="bg-gradient-to-br from-blue-700 to-blue-500 px-7 pt-7 pb-6 text-white">
           <span className="inline-flex items-center gap-2 bg-amber-400 text-blue-900 border border-amber-300 rounded-full px-4 py-1.5 text-sm font-extrabold uppercase tracking-wide shadow-md">
-            <GraduationCap className="w-4 h-4" /> Admissions Open · US &amp; UAE
+            <GraduationCap className="w-4 h-4" /> Admissions Open · US, UAE &amp; Australia
           </span>
           <h3
             id="admission-popup-title"
@@ -119,8 +119,8 @@ export default function AdmissionPopup() {
             school curriculum.
           </p>
           <p className="mt-3 text-[11px] text-white/70">
-            Now open for <span className="font-semibold text-white/90">US &amp; UAE</span> · also
-            Australia · Singapore · UK · Canada
+            Now open for <span className="font-semibold text-white/90">US, UAE &amp; Australia</span> · also
+            Singapore · UK · Canada
           </p>
         </div>
 
